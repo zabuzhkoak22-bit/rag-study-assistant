@@ -1,0 +1,4 @@
+Strategy,Avg_Latency_s,Context_Relevancy,Groundedness,Answer_Relevancy
+Basic RAG,5.6,0.9,1.0,1.0
+Sentence-Window,8.33,0.85,1.0,1.0
+Auto-Merging,4.27,0.775,1.0,1.0
